@@ -27,6 +27,7 @@ A developer friend's company, whose founder asked for a hand with its organisati
 ## What can be said today
 
 - Its founder asked Christopher (drasticstatic on GitHub) for a hand with the organisation on GitHub. ([How drasticstatic builds](https://claude.ai/artifact/LYvPPxnJMS4fKYhPA3GDaQ), read 2026-12-24)
+
 - The organisation has no public repositories and no public members. ([its page on GitHub](https://github.com/vectorcoreholdings), read 2026-12-24)
 
 ## Related

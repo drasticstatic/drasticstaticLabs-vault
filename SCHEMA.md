@@ -19,7 +19,7 @@ One rule comes before the rest: **a fact enters only if anyone can open its sour
 
 ## The body
 
-- **A fact is one bullet**, and it ends with where it was read: `([its front page](https://example.org/), read 2026-12-24)`.
+- **A fact is one bullet**, and it ends with where it was read: `([its front page](https://example.org/), read 2026-12-24)`. A blank line stands between facts, so that a reader that cuts notes into passages never cuts a fact in two.
 - **`## Always say`** holds the lines that go with every answer about this home: who it speaks for, a risk line, 988. They are the vault's own words, so they carry no source. The digest never drops them.
 - **`## Related`** links notes with `[[homes/org]]`, from the top of the vault, so that Obsidian draws the graph.
 - Words in “curly quotation marks” are exact.
