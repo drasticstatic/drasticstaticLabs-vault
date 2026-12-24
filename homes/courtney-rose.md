@@ -6,7 +6,7 @@ kind: home
 status: being set up
 audience: public
 updated: 2026-12-24
-short: "Founder of My Architect Era and a co-founder of Psanctuary. A home on GitHub is being set up, and is not open yet."
+short: "Founder of My Architect Era. A home on GitHub is being set up, and is not open yet."
 people:
   - Courtney
   - Christopher
@@ -19,7 +19,7 @@ sources:
 
 # Courtney Rose
 
-Founder of My Architect Era and a co-founder of Psanctuary. A home on GitHub is being set up, and is not open yet.
+Founder of My Architect Era. A home on GitHub is being set up, and is not open yet.
 
 ## Always say
 
@@ -37,7 +37,7 @@ Founder of My Architect Era and a co-founder of Psanctuary. A home on GitHub is 
 
 - Based in Louisville, Kentucky; sessions are online, or in person in the Louisville area. ([myarchitectera.com](https://myarchitectera.com/), read 2026-12-24)
 
-## On Psanctuary's page
+## On Psanctuary's page (a separate thing from My Architect Era, with its own site)
 
 - Co-Founder, Executive Director and Community Minister, Kentucky. ([Psanctuary's page](https://www.psanctuary.org/courtney), read 2026-12-24)
 
