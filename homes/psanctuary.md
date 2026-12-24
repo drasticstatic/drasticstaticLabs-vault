@@ -54,6 +54,7 @@ The playful, decentralized side on GitHub of an inter-tradition church whose rea
 
 ## Related
 
+- The home's own vault, the source for this home once it opens: https://github.com/psanctuary/vault
 - [[how/what-a-home-is]]
 - [[how/who-merges]]
 - [[homes/psanctuary-church]]

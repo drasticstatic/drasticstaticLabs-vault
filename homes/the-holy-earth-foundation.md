@@ -54,5 +54,6 @@ Home of Plants & Miracles, the I Am One Self retreats, and David Amaringo's visi
 
 ## Related
 
+- The home's own vault, the source for this home once it opens: https://github.com/theholyearthfoundation/vault
 - [[how/what-a-home-is]]
 - [[how/who-merges]]

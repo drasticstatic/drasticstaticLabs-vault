@@ -45,5 +45,6 @@ A place being kept for Heather. A foundation, and nothing more yet.
 
 ## Related
 
+- The home's own vault, the source for this home once it opens: https://github.com/FindYourFeathers/vault
 - [[how/what-a-home-is]]
 - [[how/who-merges]]

@@ -46,6 +46,10 @@ python3 scripts/digest.py org      # a home, at most 6,000 characters
 python3 scripts/check.py           # what the notes are held to
 ```
 
+## <img src="assets/icons/map-pin.svg" width="24" height="24" alt=""> Each home keeps its own
+
+A home's own vault, a repository named `vault` in its organisation, is the source for that home: its people and their helpers read it there and correct it there. This repository is the index that points to them, and it holds the shared notes in [`how/`](how). Each home's note here names its vault's address; until that vault is open, the address does not answer. Rhebekah Star's home has none yet. Where a home's vault and its note here differ, the home's vault and the public page it cites are right.
+
 ## <img src="assets/icons/git-pull-request.svg" width="24" height="24" alt=""> Suggest a change
 
 Is a note about you, or is something wrong or out of date? Open an [issue](../../issues) or a pull request against `main`; a person reads it and merges. If a note is about your home, your word changes it or takes it out. Not on GitHub? Use any way to reach Christopher on the [profile](https://github.com/drasticstatic).

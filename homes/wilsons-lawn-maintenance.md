@@ -47,5 +47,6 @@ Lawn care in Glen Rock, PA and across York County.
 
 ## Related
 
+- The home's own vault, the source for this home once it opens: https://github.com/WILSONSLAWNMAINTENANCE/vault
 - [[how/what-a-home-is]]
 - [[how/who-merges]]
