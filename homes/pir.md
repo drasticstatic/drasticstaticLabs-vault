@@ -62,6 +62,7 @@ A fellowship for people in recovery; this is where its open, technical work live
 
 ## Related
 
+- The home's own vault, the source for this home once it opens: https://github.com/psychedelicsinrecovery/vault
 - [[how/what-a-home-is]]
 - [[how/who-merges]]
 - [[how/the-helpers-that-answer]]

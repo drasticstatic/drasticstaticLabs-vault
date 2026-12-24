@@ -32,4 +32,5 @@ A developer friend's company, whose founder asked for a hand with its organisati
 
 ## Related
 
+- The home's own vault, the source for this home once it opens: https://github.com/vectorcoreholdings/vault
 - [[how/what-a-home-is]]

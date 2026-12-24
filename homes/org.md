@@ -62,6 +62,7 @@ A member-governed spiritual and research community: “Where science and spiritu
 
 ## Related
 
+- The home's own vault, the source for this home once it opens: https://github.com/Octagon-Religious-Research-Group-ORG/vault
 - [[how/what-a-home-is]]
 - [[how/who-merges]]
 - [[how/the-helpers-that-answer]]

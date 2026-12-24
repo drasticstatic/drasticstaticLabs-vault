@@ -45,5 +45,6 @@ Founder of My Architect Era and a co-founder of Psanctuary. A home on GitHub is 
 
 ## Related
 
+- The home's own vault, the source for this home once it opens: https://github.com/Courtney-McClure/vault
 - [[how/what-a-home-is]]
 - [[homes/psanctuary]]

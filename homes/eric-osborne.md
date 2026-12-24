@@ -47,5 +47,6 @@ Mentor, author, speaker and a co-founder of Psanctuary. A home on GitHub is bein
 
 ## Related
 
+- The home's own vault, the source for this home once it opens: https://github.com/Eric-Osborne/vault
 - [[how/what-a-home-is]]
 - [[homes/psanctuary]]

@@ -65,5 +65,6 @@ The work of David Wade Pope, which lives on his own site; this is a friend's doo
 
 ## Related
 
+- The home's own vault, the source for this home once it opens: https://github.com/theentheosproject/vault
 - [[how/what-a-home-is]]
 - [[how/who-merges]]

@@ -46,6 +46,7 @@ Vinyl wraps, fleet graphics, colour changes and brand identity, out of Warminste
 
 ## Related
 
+- The home's own vault, the source for this home once it opens: https://github.com/taylordwraps/vault
 - [[how/what-a-home-is]]
 - [[how/who-merges]]
 - [[homes/the-holy-earth-foundation]]

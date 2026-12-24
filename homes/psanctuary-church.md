@@ -48,6 +48,7 @@ The official home on GitHub of the church whose real home is psanctuary.org.
 
 ## Related
 
+- The home's own vault, the source for this home once it opens: https://github.com/psanctuarychurch/vault
 - [[how/what-a-home-is]]
 - [[how/who-merges]]
 - [[homes/psanctuary]]

@@ -52,6 +52,7 @@ Futures trader, streamer and host of TMade; behind the camera, a fashion photogr
 
 ## Related
 
+- The home's own vault, the source for this home once it opens: https://github.com/TMadeAlex/vault
 - [[how/what-a-home-is]]
 - [[how/who-merges]]
 - [[homes/market-athlete]]

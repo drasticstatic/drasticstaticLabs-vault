@@ -62,6 +62,7 @@ A nationwide fellowship; its own home is entheo.community, and this is its corne
 
 ## Related
 
+- The home's own vault, the source for this home once it opens: https://github.com/EntheoCommunity/vault
 - [[how/what-a-home-is]]
 - [[how/who-merges]]
 - [[how/the-helpers-that-answer]]
