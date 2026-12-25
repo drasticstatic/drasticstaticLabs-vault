@@ -26,7 +26,7 @@
 |---|---|---|---|
 | [Vector Core Holdings](homes/vector-core-holdings.md) | A developer friend's company, whose founder asked for a hand with its organisation on GitHub. | <https://github.com/vectorcoreholdings> | 2026-12-24 |
 | [Eric Osborne](homes/eric-osborne.md) | Mentor, author, speaker and a co-founder of Psanctuary. A home on GitHub is being set up, and is not open yet. | <https://ericsosborne.com/> | 2026-12-24 |
-| [Courtney Rose](homes/courtney-rose.md) | Founder of My Architect Era and a co-founder of Psanctuary. A home on GitHub is being set up, and is not open yet. | <https://myarchitectera.com/> | 2026-12-24 |
+| [Courtney Rose](homes/courtney-rose.md) | Founder of My Architect Era. A home on GitHub is being set up, and is not open yet. | <https://myarchitectera.com/> | 2026-12-24 |
 
 ## How the homes are kept
 
